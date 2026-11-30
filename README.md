@@ -44,7 +44,6 @@ $ whoami
 ## Hire me / reach me
 
 - Website: [130y.tech](https://130y.tech)
-- WhatsApp: [wa.me/6285250956667](https://wa.me/6285250956667)
 - Email: m130y@proton.me
 
 <div align="center"><i>Free-first, self-hosted where it makes sense, verified end-to-end.</i></div>
