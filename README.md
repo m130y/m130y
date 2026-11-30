@@ -44,6 +44,6 @@ $ whoami
 ## Hire me / reach me
 
 - Website: [130y.tech](https://130y.tech)
-- Email: m130y@proton.me
+- Email: mail@130y.tech
 
 <div align="center"><i>Free-first, self-hosted where it makes sense, verified end-to-end.</i></div>
