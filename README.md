@@ -84,9 +84,9 @@ $ whoami
 
 | Rig | Spec | Role |
 |---|---|---|
-| Mac | Apple M1 | Daily driver |
-| NEC | Windows | BOT-K — Windows workstation |
-| Dell Vostro | Ubuntu Linux · Ryzen 5 · 20 GB RAM | Homelab server — Docker, AI agents, self-hosted everything |
+| <img width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" alt="macOS" /> Mac | macOS · Apple M1 | Daily driver |
+| <img width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" alt="Windows" /> NEC | Windows | BOT-K — Windows workstation |
+| <img width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" /> Dell Vostro | Ubuntu Linux · Ryzen 5 · 20 GB RAM | Homelab server — Docker, AI agents, self-hosted everything |
 
 ![Apple M1](https://img.shields.io/badge/Apple_M1-000000?style=flat&logo=apple&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
