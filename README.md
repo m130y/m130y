@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2f,100:00ff41&height=160&section=header&text=its%20me%20130Y&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2f,100:00ff41&height=160&section=header&text=www.130y.tech&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="header" />
 
 <div align="center">
 
