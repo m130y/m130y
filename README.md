@@ -80,6 +80,19 @@ $ whoami
 ![vLLM](https://img.shields.io/badge/vLLM-Inference_Engine-7C3AED?style=flat)
 ![Embeddings](https://img.shields.io/badge/Embeddings-BGE--M3-0EA5E9?style=flat)
 
+## My systems
+
+| Rig | Spec | Role |
+|---|---|---|
+| Mac | Apple M1 | Daily driver |
+| NEC | Windows | BOT-K — Windows workstation |
+| Dell Vostro | Ubuntu Linux · Ryzen 5 · 20 GB RAM | Homelab server — Docker, AI agents, self-hosted everything |
+
+![Apple M1](https://img.shields.io/badge/Apple_M1-000000?style=flat&logo=apple&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+![Dell](https://img.shields.io/badge/Dell-007DB8?style=flat&logo=dell&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+
 ## GitHub stats
 
 <p>
