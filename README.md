@@ -1,3 +1,11 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2f,100:00ff41&height=160&section=header&text=its%20me%20130Y&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="header" />
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=640&lines=IT+Consultant+%40+130y.tech;Building+with+AI+agents+%26+cloud+tooling;Python+%2B+Node+%7C+Self-hosted+systems;RAG+%7C+LLM+gateways+%7C+Automation)](https://github.com/m130y)
+
+</div>
+
 <div align="center">
 
 # its me 130Y
@@ -62,12 +70,38 @@ $ whoami
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-000000?style=flat&logo=tailscale&logoColor=white)
 
+**AI / LLM / RAG**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented-00FF41?style=flat)
+![vLLM](https://img.shields.io/badge/vLLM-Inference_Engine-7C3AED?style=flat)
+![Embeddings](https://img.shields.io/badge/Embeddings-BGE--M3-0EA5E9?style=flat)
+
 ## GitHub stats
 
 <p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=m130y&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m130y&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
+
+
+**Streak & activity**
+
+<p>
+  <img height="160" src="https://streak-stats.demolab.com?user=m130y&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=m130y&theme=react-dark&hide_border=true&area=true" alt="Activity graph" />
+
+**Contribution snake**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m130y/m130y/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/m130y/m130y/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ## Hire me / reach me
 
