@@ -100,6 +100,11 @@ $ whoami
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m130y&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
+**Trophies**
+
+<p>
+  <img src="https://github-profile-trophy.vercel.app/?username=m130y&theme=tokyonight&no-frame=true" alt="GitHub trophies" />
+</p>
 
 **Streak & activity**
 
